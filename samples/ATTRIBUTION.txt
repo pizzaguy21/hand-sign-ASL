@@ -1,0 +1,4 @@
+Contoh gambar (satu per huruf A-Z) dari American Sign Language Dataset oleh avinashkr09 (Kaggle):
+https://www.kaggle.com/datasets/iamavinashkr090502/asl-hand-landmark-and-gesture-dataset
+Lisensi: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Gambar tidak diubah.
+Dataset lengkap tidak disertakan di repositori ini.
