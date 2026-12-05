@@ -1,5 +1,6 @@
 *.md
 !SETUP.md
+!.github/README.md
 
 .venv/
 data/
@@ -11,3 +12,10 @@ outputs/
 __pycache__/
 certs/
 tools/
+.vscode/
+*.docx
+*.pdf
+*.png
+!samples/*.png
+!hasil_laporan/final/*.png
+data-external/
